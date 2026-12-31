@@ -1,0 +1,50 @@
+{
+  "_comment": "Example sources for the German market. Copy to personal/job-sources.json and edit for your own market.",
+  "locationPattern": "berlin|germany|deutschland|\\bde\\b|remote|europe|emea|munich|münchen|hamburg|frankfurt|cologne|köln|düsseldorf|stuttgart|leipzig|dresden|chemnitz|hannover|nuremberg|nürnberg|karlsruhe|bonn|potsdam|essen|dortmund",
+  "greenhouse": [
+    "staffbase",
+    "contentful",
+    "commercetools",
+    "n26",
+    "hellofresh",
+    "traderepublicbank",
+    "sumup",
+    "getyourguide",
+    "celonis",
+    "raisin",
+    "solarisbank",
+    "grover",
+    "idnow",
+    "moia",
+    "doctolib",
+    "wolt"
+  ],
+  "ashby": [
+    "n8n",
+    "parloa",
+    "deepl",
+    "langdock",
+    "tacto",
+    "enpal",
+    "babbel",
+    "forto",
+    "buena",
+    "moss",
+    "pliant",
+    "knowunity",
+    "zenjob"
+  ],
+  "personio": [
+    "twaice",
+    "ecosia",
+    "mobimeo",
+    "clark",
+    "smava",
+    "thermondo",
+    "1komma5grad",
+    "klarx",
+    "getquin",
+    "choco"
+  ],
+  "arbeitnowPages": 5
+}

@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.local-data/
+.test-data/
+.sites-runtime/
+.env*
+!.env.example
+*.tsbuildinfo
+test-results/
+playwright-report/
+coverage/
+.job-scan/
+
+# Local-only personal data: your profile, notes and private docs
+personal/
+.DS_Store
+.superpowers/
