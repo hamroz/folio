@@ -30,7 +30,7 @@ Read before writing anything:
 
 ### Name the chat (every mode)
 
-As soon as the company and role are known (right after the first fetch), rename this session so the sidebar shows the company first: call `mcp__ccd_session_mgmt__set_session_title` (load it with ToolSearch `select:mcp__ccd_session_mgmt__set_session_title` if it isn't loaded) with `session_id: "self"` and title `<Company> – <Role>`, e.g. `Acme GmbH – Full Stack Engineer`. Company name first, then the role, nothing else: no "Apply to", no location, no job ID. For several jobs in one chat, use the first company and add ` +N` (e.g. `Acme GmbH – Full Stack Engineer +2`). If the company is unknown, fall back to the role alone.
+As soon as the company and role are known (right after the first fetch), rename this session so the sidebar shows the company first: call `mcp__ccd_session_mgmt__set_session_title` (Claude desktop app only; skip this step if the tool isn't available) (load it with ToolSearch `select:mcp__ccd_session_mgmt__set_session_title` if it isn't loaded) with `session_id: "self"` and title `<Company> – <Role>`, e.g. `Acme GmbH – Full Stack Engineer`. Company name first, then the role, nothing else: no "Apply to", no location, no job ID. For several jobs in one chat, use the first company and add ` +N` (e.g. `Acme GmbH – Full Stack Engineer +2`). If the company is unknown, fall back to the role alone.
 
 ## 1. Fetch
 

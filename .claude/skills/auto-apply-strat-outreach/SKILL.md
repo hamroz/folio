@@ -21,7 +21,7 @@ Read first, and follow them where this file doesn't override:
 - [../easy-apply/SKILL.md](../easy-apply/SKILL.md): "Do not ask. Decide."
 - [../auto-apply/platforms.md](../auto-apply/platforms.md): LinkedIn layout notes and warnings.
 
-**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title`, `session_id: "self"`, title `Outreach – <YYYY-MM-DD>`. After sending: `Outreach – <YYYY-MM-DD> (<N> sent)`.
+**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title` (Claude desktop app only; skip this step if the tool isn't available), `session_id: "self"`, title `Outreach – <YYYY-MM-DD>`. After sending: `Outreach – <YYYY-MM-DD> (<N> sent)`.
 
 ## 0. Tools and budget
 

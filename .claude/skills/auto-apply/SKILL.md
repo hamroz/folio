@@ -19,7 +19,7 @@ Read first, and follow them where this file doesn't override:
 - [../apply/writing-rules.md](../apply/writing-rules.md), [../apply/document-format.md](../apply/document-format.md), [../apply/ats-rules.md](../apply/ats-rules.md).
 - [platforms.md](platforms.md): search URLs and form playbooks for each site.
 
-**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title` with `session_id: "self"` and title `Auto-apply – <YYYY-MM-DD>`. After submitting, rename it to `Auto-apply – <YYYY-MM-DD> (<N> applied)`.
+**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title` (Claude desktop app only; skip this step if the tool isn't available) with `session_id: "self"` and title `Auto-apply – <YYYY-MM-DD>`. After submitting, rename it to `Auto-apply – <YYYY-MM-DD> (<N> applied)`.
 
 ## 0. Browser
 
@@ -76,7 +76,7 @@ Score every candidate the way a senior recruiter would before a hiring manager s
 - Security clearance, a specific degree the user lacks, or on-site outside the locations in profile §2.
 - Working student, internship, thesis, apprenticeship or trainee roles, unless profile §2 targets them.
 - **Company already applied to within the last 90 days** in `cv tracker` (even for a different role).
-- Agencies posting with no named client, and postings that ask for payment, bank details or ID up front (scam signals). A LinkedIn company name can hide an agency: check the apply link's domain and the description ("our client", "a rapidly growing … company") before shortlisting. Salve.Lab turned out to be Salve.Inno Consulting.
+- Agencies posting with no named client, and postings that ask for payment, bank details or ID up front (scam signals). A LinkedIn company name can hide an agency: check the apply link's domain and the description ("our client", "a rapidly growing … company") before shortlisting.
 
 **Score the rest:**
 - **Fit (1–5)**: how many of the top 5 must-haves are backed by **real Experience or Project facts** (never count `(hands-on, light)` skill tags as full coverage).

@@ -31,7 +31,7 @@ Read first and follow, except where this file overrides:
    - If `mkdir` fails: another run is active. If `$L/started` is younger than 6 hours, write a one-line report "another run is active, started <time>" and stop. If it's older, it's stale: replace it and continue.
    - Dry runs take the lock too.
 3. `cv applications sent-today --cap <CAP>` gives `date`, `remaining` and `linkedInEasyApply`. `CAP` is the daily cap from profile §2 (default **15**: fewer, high-fit applications beat high-volume shots). Set `RUN_DATE`. A real run stops here (release the lock, one-line report) if `remaining` is 0.
-4. Rename the chat: `mcp__ccd_session_mgmt__set_session_title` (load via ToolSearch), `session_id: "self"`, title `Daily apply – <RUN_DATE>`, or `(dry run)`. If it's refused, continue.
+4. Rename the chat: `mcp__ccd_session_mgmt__set_session_title` (Claude desktop app only; skip this step if the tool isn't available) (load via ToolSearch), `session_id: "self"`, title `Daily apply – <RUN_DATE>`, or `(dry run)`. If it's refused, continue.
 5. Load the Claude in Chrome tools in one ToolSearch call (see `/auto-apply` §0, plus `list_connected_browsers` and `javascript_tool`). Run `list_connected_browsers`.
 6. Check that Chrome PDF rendering works: `node --no-warnings --import tsx -e "import('./src/core/chrome-pdf.ts').then(m=>{if(!m.findChrome())process.exit(1)})"`. Export also refuses the react-pdf fallback by itself.
 7. Read today's report if it exists (`$APPS/Daily/<RUN_DATE>.md`). Take the jobs already handled from it. **If any earlier run today recorded a LinkedIn warning or restriction under "Sites that blocked or warned", this run does no LinkedIn work at all.**

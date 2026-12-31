@@ -17,7 +17,7 @@ Read first, and follow them where this file doesn't override:
 - [../apply/SKILL.md](../apply/SKILL.md): Setup (`cv`, `DATA`) and "Rules that never bend".
 - [../auto-apply/platforms.md](../auto-apply/platforms.md).
 
-**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title`, `session_id: "self"`, title `Focus – <YYYY-MM-DD>`. After submitting: `Focus – <YYYY-MM-DD> (<N> applied, <M> notes)`.
+**Name the chat first:** `mcp__ccd_session_mgmt__set_session_title` (Claude desktop app only; skip this step if the tool isn't available), `session_id: "self"`, title `Focus – <YYYY-MM-DD>`. After submitting: `Focus – <YYYY-MM-DD> (<N> applied, <M> notes)`.
 
 ## Volume
 
